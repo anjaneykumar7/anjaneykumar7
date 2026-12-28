@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Anjaneykumar</h1>
-<h3 align="center">🚀 Senior Flutter Developer | AI Product Engineer | Full-Stack Builder</h3>
+<h3 align="center">🚀 Senior Flutter Developer | Full-Stack Builder</h3>
 
 <p align="center">
 Building scalable mobile & web applications with Flutter, Next.js & AI
