@@ -33,9 +33,10 @@ Building scalable mobile & web applications with Flutter, Next.js & AI
 </p>
 
 ### ⚙ Architecture & Tools
-- GetX
-- Provider
 - BLOC
+- Provider
+- GetX
+- Clean Architecture
 - MVC Architecture  
 - REST APIs  
 - Supabase / MongoDB  
